@@ -1,0 +1,32 @@
+# Release Steps
+
+This list is a reminder for things we need to take care of when releasing a new version of Vaults.
+
+###  Update translations
+
+We use po files, so update it accordingly: `xgettext --files-from=po/POTFILES.in --from-code=UTF-8 --output po/new.pot`
+
+### Update screenshots
+
+In case of some UI changes, we should update the screenshots displaying the current state-of-the-art.
+
+### Update metainfo description
+
+The metainfo file contains information displayed on Flathub and sources that use it (e.g. GNOME Software).
+
+### Pepare Github Release
+
+After all these things, we can prepare the relase:
+* Create release branch in the following format: `vaults-0.Y`
+* Create tag on main in the following format: `0.Y.Z`
+* Create tar by: `meson _build && ninja -C _build dist`
+* Push branch + tag to Github
+* Add tar to release
+
+### Prepare Flathub Release
+
+When we published our new release on Github, we can update our Flatpak. We need to update the Flatpak repository by adding new link, eventually updating dependencies, and SHA256 value
+
+### Post-release chore
+
+When the new version was published on Flathub, we can finally update our branch to the next development version, i.e. bumping the minor version up by one within `meson.build` in the root directory and within the `cargo.toml` file.
