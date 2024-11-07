@@ -1,5 +1,3 @@
-# Release Steps
-
 This list is a reminder for things we need to take care of when releasing a new version of Vaults.
 
 ###  Update translations
