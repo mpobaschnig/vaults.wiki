@@ -2,7 +2,10 @@ This list is a reminder for things we need to take care of when releasing a new 
 
 ###  Update translations
 
-We use po files, so update it accordingly: `xgettext --files-from=po/POTFILES.in --from-code=UTF-8 --output po/new.pot`
+We use po files, so update it accordingly by either:
+
+1. Call xgettext directlry: `xgettext --files-from=po/POTFILES.in --from-code=UTF-8 --output po/vaults.pot`, or
+2. Use `meson compile vaults-pot` within the meson build directory
 
 ### Update screenshots
 
