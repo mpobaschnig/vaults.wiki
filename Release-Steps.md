@@ -4,7 +4,7 @@ This list is a reminder for things we need to take care of when releasing a new 
 
 We use po files, so update it accordingly by either:
 
-1. Call xgettext directlry: `xgettext --files-from=po/POTFILES.in --from-code=UTF-8 --output po/vaults.pot`, or
+1. Call xgettext directly: `xgettext --files-from=po/POTFILES.in --from-code=UTF-8 --output po/vaults.pot`, or
 2. Use `meson compile vaults-pot` within the meson build directory
 
 ### Update screenshots
@@ -15,7 +15,7 @@ In case of some UI changes, we should update the screenshots displaying the curr
 
 The metainfo file contains information displayed on Flathub and sources that use it (e.g. GNOME Software).
 
-### Pepare Github Release
+### Prepare GitHub Release
 
 After all these things, we can prepare the relase:
 * Create release branch in the following format: `vaults-0.Y`
@@ -26,7 +26,7 @@ After all these things, we can prepare the relase:
 
 ### Prepare Flathub Release
 
-When we published our new release on Github, we can update our Flatpak. We need to update the Flatpak repository by adding new link, eventually updating dependencies, and SHA256 value
+When we published our new release on GitHub, we can update our Flatpak. We need to update the Flatpak repository by adding new link, eventually updating dependencies, and SHA256 value
 
 ### Post-release chore
 
