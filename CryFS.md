@@ -2,7 +2,7 @@ Vaults uses `fuse2` to mount encrypted folders, which is usually automatically i
 
 In case you want to use `CryFS`, you need to install it on the host. Usually it's called `fuse` or `libfuse` in the repository. In case the distribution removed the package, you need to either install it from a third-party repository, or build it yourself.
 
-### Fedora/Red Hat (and distributions using `dnf` package manager)
+### Fedora/Red Hat
 ```
 $ sudo dnf install fuse
 ```
